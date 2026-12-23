@@ -23,7 +23,9 @@ const env = {
   jwtSecret: process.env.JWT_SECRET || '',
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
   bcryptSaltRounds: Number.parseInt(process.env.BCRYPT_SALT_ROUNDS, 10) || 12,
-  clientOrigin: process.env.CLIENT_ORIGIN || 'http://localhost:3000',
+  clientOrigin:
+    process.env.CLIENT_ORIGIN ||
+    'https://college-event-management-system-three-jet.vercel.app,http://localhost:3000',
 };
 
 module.exports = { env, validateEnv };
